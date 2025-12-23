@@ -1,0 +1,273 @@
+/* ================= GLOBAL ================= */
+.home {
+  background: #050914;
+  color: white;
+  font-family: "Inter", sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(6, 13, 34, 0.95);
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 30px;
+  border-bottom: 1px solid #1f2a5a;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo img {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+}
+
+.nav-logo span {
+  color: #6f8cff;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.nav-links a,
+.nav-btn {
+  margin-left: 20px;
+  color: #cfd6ff;
+  text-decoration: none;
+}
+
+.nav-btn {
+  background: #4f6cff;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+/* ================= BACKGROUND SECTION ================= */
+.bg-section {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(5, 9, 20, 0.85);
+  padding: 90px 20px;
+  text-align: center;
+}
+
+/* ================= HERO ================= */
+/* ================= HERO (FULL SCREEN) ================= */
+
+.hero {
+  min-height: 100vh;           /* 👈 FULL SCREEN */
+  width: 100%;
+  display: flex;
+  align-items: center;         /* vertical centering */
+  justify-content: center;     /* horizontal centering */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero h1 span {
+  color: #6f8cff;
+}
+
+.hero-buttons {
+  margin-top: 25px;
+}
+
+
+/* ================= BUTTONS ================= */
+.btn {
+  padding: 12px 26px;
+  border-radius: 10px;
+  margin: 5px;
+}
+
+.primary {
+  background: #5472f6;
+}
+
+.outline {
+  border: 2px solid #4563f6;
+}
+
+/* ================= PREVIEW ================= */
+.preview {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.preview-cards {
+  display: grid;
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.preview-card {
+  background: #0e1a3c;
+  padding: 30px;
+  border-radius: 18px;
+}
+
+/* ================= MEMBERSHIP PLANS (HOME) ================= */
+
+.plans-home {
+  padding: 90px 20px;
+  text-align: center;
+  background: linear-gradient(180deg, #050914, #0b1433);
+}
+
+.plans-home h2 {
+  font-size: 2.4rem;
+  color: #6f8cff;
+  margin-bottom: 10px;
+}
+
+.plans-subtitle {
+  color: #b8c2ff;
+  margin-bottom: 50px;
+  font-size: 1.05rem;
+}
+
+.plans-grid {
+  display: grid;
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.plan-card {
+  background: linear-gradient(180deg, #0e1a3c, #070e24);
+  padding: 35px 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(80, 110, 255, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(80, 110, 255, 0.35);
+}
+
+.plan-card h3 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.plan-card .price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #6f8cff;
+  margin-bottom: 20px;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.plan-card ul li {
+  margin-bottom: 10px;
+  color: #cfd6ff;
+}
+
+.plan-card.popular {
+  border: 2px solid #6f8cff;
+  box-shadow: 0 0 35px rgba(111, 140, 255, 0.4);
+}
+
+
+/* ================= WHY ================= */
+.why-grid {
+  display: grid;
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.why-card {
+  background: #0e1a3c;
+  padding: 30px;
+  border-radius: 18px;
+}
+
+/* ================= TESTIMONIALS ================= */
+.testimonial-grid {
+  display: grid;
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.testimonial-card {
+  background: #0e1a3c;
+  padding: 30px;
+  border-radius: 18px;
+}
+
+.testimonial-card span {
+  display: block;
+  margin-top: 10px;
+  color: #9aa4e4;
+}
+
+/* ================= BMR ================= */
+.bmr {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.bmr-box {
+  max-width: 400px;
+  margin: auto;
+}
+
+.bmr-box input,
+.bmr-box select,
+.bmr-box button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  background: #0b1433;
+  border: 1px solid #2c3e8f;
+  color: white;
+}
+
+/* ================= CONTACT ================= */
+.contact {
+  text-align: center;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  padding: 20px;
+  background: #02040b;
+  text-align: center;
+  color: #9aa7ff;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .overlay {
+    padding: 70px 16px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
